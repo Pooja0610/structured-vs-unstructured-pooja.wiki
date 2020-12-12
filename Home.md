@@ -25,7 +25,7 @@ formats; they seem more like structured documents.
 Characteristics | Familiar data appears in same place every time | Data appears in unexpected places in document
 Examples | Insurance claim form, Employment application | A letter, Hand written note
 Used by Organizations | Low volume operations, Internally created invoices | High volume operations, Invoices received from outside the organization
-Image | ---------------- | ---------------
+Image | ![Structured with set format](https://github.com/Pooja0610/structured-vs-unstructured-pooja/blob/main/proposal-form-form300-1-638.jpg) | ---------------
 
 
 ***
