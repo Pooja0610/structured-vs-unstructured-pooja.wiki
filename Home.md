@@ -11,36 +11,25 @@ With a structured document, certain information always appears in the same locat
 ## Unstructured authoring - It has the opposite characteristics. Information can appear in unexpected places on the document. 
 ### Example - a hand written note or a whitepaper. 
 
-Structured authoring and Unstructured authoring can be found together.
+# Structured authoring and Unstructured authoring can be found together.
 ## Example - Suppliers’ invoices are mostly a structured document with a consistent appearance from one billing period to the next. 
 However, when viewed in aggregate by an accounts payable department that receives thousands of invoices daily in a myriad of different
 formats; they seem more like structured documents.
 
-What About Template-Based OCR Systems
+# 
+***
+# Characteristics of Structured and Unstructured Documents:
 
-Characteristics of Structured and Unstructured Documents:
+| Type of Document | Structured | Unstructured |
+----------------- | ---------------- | ---------------
+Characteristics | Familiar data appears in same place every time | Data appears in unexpected places in document
+Examples | Insurance claim form, Employment application | A letter, Hand written note
+Used by Organizations | Low volume operations, Internally created invoices | High volume operations, Invoices received from outside the organization
+Image | ---------------- | ---------------
 
-Type of Document Structured Unstructured
-Characteristics: • Familiar data appears in
-the same place every
-time.
-• Data appears in
-unexpected places in the
-document.
-Examples: • Insurance claim form
-• Employment application
-• A letter
-• A hand-written note
-Used by Organizations: • Low volume operations
-• Internally created
-invoices
-• High volume operations
-• Invoices received from
-outside the organization 
-
-Conclusion
-Every organization will have both structured and unstructured document with which to
-contend. It is generally a good idea to purchase a document imaging system that offers
+# Conclusion
+Every organization will have both structured and unstructured document with which to contend. 
+It is generally a good idea to purchase a document imaging system that offers
 the maximum capabilities to deal with both types of documents, rather than purchasing a
 system that caters only to a single document type. 
 
