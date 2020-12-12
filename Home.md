@@ -27,6 +27,8 @@ Examples | Insurance claim form, Employment application | A letter, Hand written
 Used by Organizations | Low volume operations, Internally created invoices | High volume operations, Invoices received from outside the organization
 Image | ---------------- | ---------------
 
+
+***
 # Conclusion
 Every organization will have both structured and unstructured document with which to contend. 
 It is generally a good idea to purchase a document imaging system that offers
