@@ -35,4 +35,8 @@ It is generally a good idea to purchase a document imaging system that offers
 the maximum capabilities to deal with both types of documents, rather than purchasing a
 system that caters only to a single document type. 
 
+[poojakaushik06@gmail.com](mailtopoojakaushik06@gmail.com)
 
+# Table of Contents
+1. [My topic title](#Structured-authoring-vs-Unstructured-authoring)
+2. [My topic subtitle](#Characteristics-of-Structured-and-Unstructured-Documents)
